@@ -1,0 +1,11 @@
+crewai
+mcp
+pandas
+numpy
+pyarrow
+pandas-ta
+pydantic
+rich
+pytest
+fastmcp
+pyyaml

@@ -1,0 +1,6 @@
+prices_ref: "/home/broly/code/agentic-earendel/historical-prices-returns-factory/data/feature_store/dataset_type=prices/frequency=1d/run_id=run_5c647a01fdea/universe_hash=7514bbc27429f211"
+returns_ref: "/home/broly/code/agentic-earendel/historical-prices-returns-factory/data/feature_store/dataset_type=returns/frequency=1d/run_id=run_5c647a01fdea/universe_hash=7514bbc27429f211"
+run_id: "run_5c647a01fdea"
+out_root: "./data/feature_store"
+reports_root: "./reports"
+catalog: "./configs/indicators_catalog.yaml"

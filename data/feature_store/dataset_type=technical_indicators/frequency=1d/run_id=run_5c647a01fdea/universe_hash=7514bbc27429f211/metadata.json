@@ -1,0 +1,94 @@
+{
+  "dataset_type": "technical_indicators",
+  "run_id": "run_5c647a01fdea",
+  "universe_hash": "7514bbc27429f211",
+  "freq": "1d",
+  "timezone": "UTC",
+  "created_at": "2026-02-15T20:10:01Z",
+  "upstream": {
+    "prices_ref": "/home/broly/code/agentic-earendel/historical-prices-returns-factory/data/feature_store/dataset_type=prices/frequency=1d/run_id=run_5c647a01fdea/universe_hash=7514bbc27429f211",
+    "returns_ref": "/home/broly/code/agentic-earendel/historical-prices-returns-factory/data/feature_store/dataset_type=returns/frequency=1d/run_id=run_5c647a01fdea/universe_hash=7514bbc27429f211",
+    "prices_schema_hash": "106d40078950c4a02968fd1df5571fef8e9e075fea084af24638dc23955ab592",
+    "returns_schema_hash": "5287d9df2d3021f0fd0e202f695ca6c4020e82690ba853aefc9042a04b82c336",
+    "qa_ref": "/home/broly/code/agentic-earendel/historical-prices-returns-factory/reports/run_5c647a01fdea/qa_report.json",
+    "upstream_run_summary": "/home/broly/code/agentic-earendel/historical-prices-returns-factory/reports/run_5c647a01fdea/run_summary.json"
+  },
+  "price_field_used": "close",
+  "indicator_catalog": {
+    "version": "v1",
+    "items": {
+      "version": "v1",
+      "trend": {
+        "sma": [
+          5,
+          10,
+          20,
+          50,
+          200
+        ],
+        "ema": [
+          5,
+          10,
+          12,
+          26,
+          50,
+          200
+        ],
+        "macd": {
+          "fast": 12,
+          "slow": 26,
+          "signal": 9
+        }
+      },
+      "momentum": {
+        "rsi": [
+          5,
+          6,
+          14
+        ],
+        "stochastic": {
+          "k": 14,
+          "d": 3,
+          "smooth": 3
+        },
+        "williams_r": [
+          14
+        ],
+        "roc": [
+          5,
+          10,
+          20
+        ]
+      },
+      "volatility": {
+        "atr": [
+          14
+        ],
+        "bbands": {
+          "period": 20,
+          "std": 2
+        }
+      },
+      "volume": {
+        "obv": true,
+        "mfi": [
+          14
+        ]
+      },
+      "return_derived": {
+        "include_upstream_returns": [
+          1,
+          5,
+          10,
+          20
+        ],
+        "rolling_vol": [
+          10,
+          20,
+          60
+        ]
+      }
+    }
+  },
+  "schema_hash": "061ac3251509a8fa600f520cba62f89ec6392bbb9eacb92c083a1f32b16dbccb"
+}

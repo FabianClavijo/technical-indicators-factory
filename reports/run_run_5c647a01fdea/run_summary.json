@@ -1,0 +1,7 @@
+{
+  "run_id": "run_5c647a01fdea",
+  "dataset_ref": "data/feature_store/dataset_type=technical_indicators/frequency=1d/run_id=run_5c647a01fdea/universe_hash=7514bbc27429f211",
+  "qa_ok": true,
+  "issues": [],
+  "lineage_hash": "8a7a242435a246dfb524867455fc410525a259225f45cd3368c8e7d06aa70f35"
+}

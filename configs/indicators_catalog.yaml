@@ -1,0 +1,27 @@
+version: v1
+trend:
+  sma: [5, 10, 20, 50, 200]
+  ema: [5, 10, 12, 26, 50, 200]
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+momentum:
+  rsi: [5, 6, 14]
+  stochastic:
+    k: 14
+    d: 3
+    smooth: 3
+  williams_r: [14]
+  roc: [5, 10, 20]
+volatility:
+  atr: [14]
+  bbands:
+    period: 20
+    std: 2
+volume:
+  obv: true
+  mfi: [14]
+return_derived:
+  include_upstream_returns: [1, 5, 10, 20]
+  rolling_vol: [10, 20, 60]
